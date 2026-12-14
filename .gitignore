@@ -6,4 +6,5 @@ Thumbs.db
 node_modules/
 
 # секреты никогда не коммитим
-.env
+*.env
+*.tmp
