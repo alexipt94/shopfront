@@ -1,4 +1,4 @@
 # ShopFront
 
 Учебный проект: одностраничный каталог товаров. Курс 1 проекта i-slides.
-Это копия!
+Сайт: https://alexipt94.github.io/shopfront/
